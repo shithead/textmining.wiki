@@ -12,12 +12,12 @@
   * Score (Mittelung aller jemals Erhaltenen Antworten zu Zeit Verhältnissen)
   * Lob (schriftliche Beglückwünschung)
 
-* Module
- 1.  Anfang
+**Module**
+* Anfang
   * Angabe von Lernzielen
- 2. Mitte
+* Mitte
   * Akzentuierung wichtiger Punkte (emphasize)
- 3. Ende
+* Ende
   * Literaturhinweise
   * Umsetzungsbeispiele
 
