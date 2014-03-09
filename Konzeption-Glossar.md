@@ -1,6 +1,8 @@
 Avatar: Animierte oder graphisch dargestellte Figur für die Webseite
 
-Cookie:
+Client: Maschine auf dem der webbrowser ausgeführt wird
+
+Cookie: kleine Datei mit einer Daten Struktur
 
 Modul: Themenbereiche der Korpuslinguistik (z.B. "Kollokationen", "Grundlagen der Visualisierung")
 
@@ -10,8 +12,8 @@ Korpus:
 
 Kapitel: Einzelne Abschnitte innerhalb eines Moduls
 
-XMPP:
+Server: Maschine auf dem die Webseite liegt und ausgeliefert wird
 
-Server:
+XMPP: ein Protokoll das zur Übertragung von Nachrichten verwendet wird z.B. bei Jabber (RFC 6122)
 
-Client:
+
