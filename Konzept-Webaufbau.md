@@ -35,8 +35,11 @@
 
 # Sekundär
 
-* Offene Fragen als Anregung zum weiteren Experimentieren anbieten  spielerisches Selbstentdecken, z.B. „Welches Kollokationsprofil würde dich spontan interessieren?“ 
+* Offene Fragen als Anregung zum weiteren Experimentieren anbieten
+* spielerisches Selbstentdecken, z.B. „Welches Kollokationsprofil würde dich spontan interessieren?“ 
  oder Aufgaben, die dann im Seminar präsentiert bzw. besprochen werden, z.B. „Welche Verben sind die frequentesten Kollokationspartner von X?“
 
 * evtl. Aufgreifen des Prinzips von Kindersendungen: 
 Fragen einbauen wie „Welche Anwendungsmöglichkeiten fallen dir ein?“, woraufhin eine (sichtbare) Zeit abläuft, bevor die Anwendungsmöglichkeiten dann# Primär
+
+* Chatsystem (XMPP)
