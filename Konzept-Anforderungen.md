@@ -6,9 +6,10 @@
 * Kompatibilität mit [R-Project](http://www.r-project.org/index.html)
 
 ##Standartansicht 
-* ist vertikal in 2 Hälften gesplittet
+* ist vertikal gesplittet in
  * Theorie- und Trainingsansicht durch integriertes Korpus
- * Daetailbox (erweiterte Ansicht)
+* ist horizontal gesplittet mit
+ * Detailbox (erweiterte Ansicht)
 
 ##Quiz 
 * mit Multiple Choice Aufgaben
