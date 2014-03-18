@@ -1,7 +1,8 @@
 #Rahmenbedingungen
+##Betriebssystem
+##Hardware
 
 #funktionale Anforderungen
-
 * Kompatibilität mit [R-Project](http://www.r-project.org/index.html)
 
 ##Standartansicht 
