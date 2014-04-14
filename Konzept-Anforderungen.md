@@ -10,6 +10,7 @@
 * Kapitel und Module
  * hierachisiert
  * XML-Dateien
+* Korpusintegration
 
 #Qualitätsanforderungen
 * Frontend intuitiv
