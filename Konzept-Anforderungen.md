@@ -1,10 +1,12 @@
-#Rahmenbedingungen
-* Installation 
- * ist eine Kontainerextraktion
-  * zip
-  * tar
+# technisch/technologische Rahmenbedingungen
+## Installation 
+* ist eine Kontainerextraktion
+ * zip/tar
+ * alle Programmierabhägigkeiten sind enthalten
+* Programmiersprache
+ * Perl5.##
 
-#funktionale Anforderungen
+# funktionale Anforderungen
 * Nutzerverwaltung über OPAL
 * export von Ergebnissen.
 * Kapitel und Module
@@ -12,7 +14,7 @@
  * XML-Dateien
 * Korpusintegration
 
-#Qualitätsanforderungen
+# Qualitätsanforderungen
 * Frontend intuitiv
 * kurz Antwortszeit des Systems
 * Portabilität
