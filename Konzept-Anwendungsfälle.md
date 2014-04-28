@@ -1,4 +1,4 @@
-# Nutzer
+# Student
 * betritt Webseite
  * via OPAL
 * wählt Modul
@@ -17,7 +17,7 @@
  * misserfolg
 * export aktuelles Ergebnis
 
-# Administrator
+# Professor
 * installiert das Programm
 * fügt weitere Module hinzu
 * fügt weitere Kapitel hinzu
