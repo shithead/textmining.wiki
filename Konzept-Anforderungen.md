@@ -1,17 +1,18 @@
 # technisch/technologische Rahmenbedingungen
-## Installation 
-* ist eine Kontainerextraktion
+* Installation ist eine Kontainerextraktion
  * zip/tar
  * alle Programmierabhägigkeiten sind enthalten
 * Programmiersprache
  * Perl5.##
 
+# organisatorische Rahmenbedingung
+* Kapitel und Module
+ * hierachisiert
+
 # funktionale Anforderungen
 * Nutzerverwaltung über OPAL
 * export von Ergebnissen.
-* Kapitel und Module
- * hierachisiert
- * XML-Dateien
+* Kapitel und Module werden über XML-Dateien erstellt
 * Korpusintegration
 
 # Qualitätsanforderungen
