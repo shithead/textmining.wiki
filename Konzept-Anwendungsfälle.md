@@ -1,4 +1,4 @@
-#Nutzer
+# Nutzer
 * betritt Webseite
  * via OPAL
 * wählt Modul
@@ -7,11 +7,11 @@
 * führt Kapitel aus
  *  (fortsetzend) zu einen späteren Zeitpkt
  * ein bereits besuchtes 
-* schließt Kapitel nicht ab
+* verlässt Kapitel vor Beendigung
 * schließt Kapitel ab
  * erfolgreich
  * misserfolg
-* schließt Modul nicht ab
+* verlässt Modul vor Beendigung
 * schließt Modul ab
  * erfolgreich
  * misserfolg
