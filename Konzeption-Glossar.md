@@ -1,3 +1,5 @@
+AdministratorIn: Person welche die Lerninhalte erstellt (XML).
+
 Avatar: Animierte oder graphisch dargestellte Figur für die Webseite
 
 Client: Maschine auf dem der webbrowser ausgeführt wird
@@ -12,8 +14,10 @@ Korpus:
 
 Kapitel: Einzelne Abschnitte innerhalb eines Moduls
 
+NutzerIn: Person welche das E-Learning Programm im Sinne von Lehre und Studium verwendet.
+
 Server: Maschine auf dem die Webseite liegt und ausgeliefert wird
 
-XMPP: ein Protokoll das zur Übertragung von Nachrichten verwendet wird z.B. bei Jabber (RFC 6122)
+XML: Ein Daten Modell mit Namensräumen und Struktur
 
 

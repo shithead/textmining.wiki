@@ -1,6 +1,6 @@
 # Entities
 
-* StudentIn
-* ProfessorIn
+* NutzerIn
+* AdministratorIn
 * Modul
 * Kapitel

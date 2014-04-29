@@ -1,7 +1,7 @@
 # technisch/technologische Rahmenbedingungen
 * Installation ist eine Kontainerextraktion
  * zip/tar
- * alle Programmierabhägigkeiten sind enthalten
+ * alle Programmierabhängigkeiten sind enthalten
 * Programmiersprache
  * Perl5.##
 
