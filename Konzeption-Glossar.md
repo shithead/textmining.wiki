@@ -1,8 +1,18 @@
+muss: Aufgaben die bis zur Abgabe erstellt worden ist.
+
+soll: Empfehlungen die umzusetzen sind.
+
+kann: Wünsche die umzusetzen sind.
+
 Avatar: Animierte oder graphisch dargestellte Figur für die Webseite
 
 Client: Maschine auf dem der webbrowser ausgeführt wird
 
+Controller: Interaktionsoberfläche mit dem Korpus und dem Nutzer.
+
 Cookie: kleine Datei mit einer Daten Struktur
+
+Lemma: 
 
 Modul: Themenbereiche der Korpuslinguistik (z.B. "Kollokationen", "Grundlagen der Visualisierung")
 
