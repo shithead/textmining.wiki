@@ -12,13 +12,13 @@ Controller: Interaktionsoberfläche mit dem Korpus und dem Nutzer.
 
 Cookie: kleine Datei mit einer Daten Struktur
 
-Lemma: 
+Lemma: die Grundform eines Wortes, unter welcher man das Wort auch nachschlagen würde (=Stichwort)
 
 Modul: Themenbereiche der Korpuslinguistik (z.B. "Kollokationen", "Grundlagen der Visualisierung")
 
 Kollokationen: Kollokationen sind Gruppen von Wörtern, die häufiger zusammen auftreten, als dass es rein zufällig sein könnte. Darunter fallen Wortgruppen wie "Guten Tag" oder "in der Nacht auf gestern", aber auch "der Mensch" oder Sprichwörter.
 
-Korpus: 
+Korpus: (als Datenbank angelegte) Sammlung von Texten/Schriften/Äußerungen o.ä.
 
 Kapitel: Einzelne Abschnitte innerhalb eines Moduls
 
