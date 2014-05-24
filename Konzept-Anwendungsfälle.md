@@ -23,4 +23,5 @@
 * fügt weitere Kapitel hinzu
 * entfernt Modul
 * entfernt Kapitel
+* import/export SCORM-Paket
 
