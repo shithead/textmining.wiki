@@ -4,4 +4,4 @@
 Visualisierung der erforderlichen Zeitinvestition (https://www.docker.io/gettingstarted/#)
 
 
- 
+* Chatsystem (XMPP)
