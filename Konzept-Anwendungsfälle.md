@@ -17,11 +17,15 @@
  * misserfolg
 * export aktuelles Ergebnis
 
-# AdministrationIn
+# AdministratorIn
 * installiert das Programm
-* fügt weitere Module hinzu
-* fügt weitere Kapitel hinzu
-* entfernt Modul
-* entfernt Kapitel
+* hinzufügen/aktualisieren
+    * Kurse
+    * Module
+    * Kapitel
+* entfernen
+    * Kurse
+    * Modul
+    * Kapitel
 * import/export SCORM-Paket
 
