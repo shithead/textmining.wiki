@@ -8,56 +8,33 @@
 
 # Vorbedingung
 
-* SW-System muss installiert sein
-* SW-System sollte via Webbrowser erreichbar sein
-* Kurs muss in gültigen Format sein
-* Kurs kann in SCORM-Format sein
+* Kurs muss hochgeladen sein
 
 # Nachbedingung
 
-* Kurs ist auswählbar
-
-    Kurs =
-    {
-        Modul = 
-        {
-            N.A.,
-            Kapitel =
-            {
-                N.A.
-            }
-        }
-    }
+* Kurspacket ist entpackt
 
 # Trigger
 
-Kurs wird hinzugefügt
+keiner
 
 # Szenarios
-1. __Hauptszenario (Standardablauf):__ Kurs wird via Webseite hinzugefügt oder aktualisiert
-    1. Kurspacket hochladen
-    2. Kurspacket auswählen
-    3. Kursdatenstruktur auslesen
-    4. Gleichnamiger Kurs wird gelöscht
-    5. Erstellung der Verzeichnissstruktur
-    6. Entpacken der Kursdaten
+1. __Hauptszenario:__ Kurs wird via Webseite hinzugefügt oder aktualisiert
+    1. Kurspacket auswählen
+    2. Kurspacket entpacken
 2. __Nebenszenario:__ Kurs wird direkt auf dem Zielrechner hinzugefügt oder aktualisiert
-    1. Kurspacket in das vorgesehende Verzeichnis hochladen
-    2. Kurspacket auswählen
-    3. Kursdatenstruktur auslesen
-    4. Gleichnamiger Kurs wird gelöscht
-    5. Erstellung der Verzeichnissstruktur
-    6. Entpacken der Kursdaten
+    1. Verzeichnis für entpackten Kurs im *data* Verzeichnis erstellen
+    2. Kurspacket aus dem *upload* Verzeichnis entpacken
 
 # Satzschablone
 
-Beim Hinzufügen oder Aktualisieren eines Kurses über die AdministratorIn Oberfläche
-des SW-Systems muss das "Kurs hinzufügen"-System die Datenstruktur
-des Kurspacketes auslesen. Wenn ein gleichnamiger Kurs existiert wird dieser
-gelöscht. Anschließend muss das Anlegen der Verzeichnisstruktur vom Kurs erfolgreich
-sein und das Entpacken der Kursdatei gelingen.
+Beim Hinzufügen oder Aktualisieren eines Kurses über die Administrationsoberfläche
+des SW-Systems muss sich das Kurs-Packet im *upload* Verzeichnis befinden.
+Das *Kurs hinzufügen*-System erstellt im *data* Verzeichnis ein Verzeichnis
+mit dem Namen des Metatag _title_ des Kurses.
+Wenn ein gleichnamiges Kursverzeichnis existiert wird dieser gelöscht.
+Für ein erfolgreiches Ergebnis muss das Anlegen der Verzeichnisstruktur vom
+Kurs erfolgreich sein und das Entpacken der Kursdatei gelingen.
 
-Beim Hinzufügen oder Aktualisieren eines Kurses durch das direkte Hochladen auf 
-den Zielrechner muss das Kurspacket in das hierfür vorgesehende Verzeichnis
-abgelegt werden. Weitere Schritte sind identisch mit dem Aktualisieren von Kursen
-via Webseite.
+Beim Hinzufügen oder Aktualisieren eines Kurses durch den/die AdministratorIn muss
+das Kursverzeichnis im *data* Verzeichnis per Hand angelegt werden.

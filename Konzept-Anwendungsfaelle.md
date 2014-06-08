@@ -1,6 +1,15 @@
+# AdministratorIn
+* import SCORM-Packet
+* import Kurs-Packet
+* export Kurs-/SCORM-Packet
+* löschen von Kurs-Packeten
+* hinzufügen/aktualisieren von Kursen
+* entfernen von Kursen
+
 # NutzerIn
 * betritt Webseite
  * via OPAL
+* wählt Kurs
 * wählt Modul
 * wählt Kapitel
 * wählt Schwerigkeitsgrad
@@ -16,16 +25,4 @@
  * erfolgreich
  * misserfolg
 * export aktuelles Ergebnis
-
-# AdministratorIn
-* installiert das Programm
-* hinzufügen/aktualisieren
-    * Kurse
-    * Module
-    * Kapitel
-* entfernen
-    * Kurse
-    * Modul
-    * Kapitel
-* import/export SCORM-Paket
 
