@@ -1,62 +1,66 @@
 digraph dtd_flowchart {
-dtd_kursiv [label="kursiv", tooltip=""]
-dtd_kursiv -> {dtd_PCDATA};
 dtd_page [label="page", tooltip=""]
-dtd_page -> {dtd_check, dtd_h1, dtd_h2, dtd_h3, dtd_img, dtd_p, dtd_ul};
+dtd_page -> {dtd_check, dtd_h1, dtd_h2, dtd_h3, dtd_img, dtd_list, dtd_p};
 dtd_date [label="date", tooltip=""]
 dtd_date -> {dtd_PCDATA};
-dtd_chapter [label="chapter", tooltip=" type NMTOKEN #IMPLIED id NMTOKEN #REQUIRED"]
+dtd_chapter [label="chapter", tooltip=" type NMTOKEN #IMPLIED id CDATA #REQUIRED"]
 dtd_chapter -> {dtd_page};
 dtd_img [label="img", tooltip=" src CDATA #REQUIRED"]
 dtd_img -> {dtd_PCDATA};
-dtd_author [label="author", tooltip=""]
-dtd_author -> {dtd_PCDATA};
-dtd_term [label="term", tooltip=""]
-dtd_term -> {dtd_PCDATA, dtd_emph, dtd_foreign, dtd_kursiv};
 dtd_meta [label="meta", tooltip=""]
 dtd_meta -> {dtd_title, dtd_version, dtd_date, dtd_authors};
-dtd_check [label="check", tooltip=""]
-dtd_check -> {dtd_answer, dtd_question};
-dtd_text [label="text", tooltip=""]
-dtd_text -> {dtd_PCDATA, dtd_ul, dtd_p};
-dtd_person [label="person", tooltip=" name CDATA #REQUIRED"]
-dtd_person -> {dtd_PCDATA, dtd_person};
 dtd_url [label="url", tooltip=" href CDATA #REQUIRED"]
 dtd_url -> {dtd_PCDATA};
-dtd_option [label="option", tooltip=""]
-dtd_option -> {dtd_text, dtd_action};
-dtd_module [label="module", tooltip=" id NMTOKEN #REQUIRED"]
-dtd_module -> {dtd_chapter, dtd_meta};
-dtd_ul [label="ul", tooltip=" type   ordered #IMPLIED"]
-dtd_ul -> {dtd_li};
+dtd_list [label="list", tooltip=" type ( ordered ) #IMPLIED"]
+dtd_list -> {dtd_li};
 dtd_authors [label="authors", tooltip=""]
 dtd_authors -> {dtd_author};
 dtd_course [label="course", tooltip=""]
 dtd_course -> {dtd_meta, dtd_module};
 dtd_h1 [label="h1", tooltip=""]
 dtd_h1 -> {dtd_PCDATA, dtd_term};
-dtd_version [label="version", tooltip=""]
-dtd_version -> {dtd_PCDATA};
-dtd_answer [label="answer", tooltip=" type multi #IMPLIED"]
-dtd_answer -> {dtd_option};
-dtd_h2 [label="h2", tooltip=""]
-dtd_h2 -> {dtd_PCDATA, dtd_term};
-dtd_question [label="question", tooltip=""]
-dtd_question -> {dtd_text};
-dtd_bib [label="bib", tooltip=" page CDATA id CDATA #REQUIRED"]
-dtd_bib -> {dtd_PCDATA, dtd_person};
 dtd_foreign [label="foreign", tooltip=""]
 dtd_foreign -> {dtd_PCDATA};
-dtd_p [label="p", tooltip=" type NMTOKEN #IMPLIED"]
-dtd_p -> {dtd_PCDATA, dtd_url, dtd_bib, dtd_emph, dtd_foreign, dtd_img, dtd_kursiv, dtd_person, dtd_term};
-dtd_emph [label="emph", tooltip=""]
-dtd_emph -> {dtd_PCDATA};
-dtd_li [label="li", tooltip=" type NMTOKEN #IMPLIED"]
-dtd_li -> {dtd_PCDATA, dtd_url, dtd_bib, dtd_emph, dtd_foreign, dtd_img, dtd_kursiv, dtd_person, dtd_term};
-dtd_action [label="action", tooltip=""]
-dtd_action -> {dtd_text, dtd_url};
+dtd_li [label="li", tooltip=" type ( detail | exercise ) #IMPLIED"]
+dtd_li -> {dtd_PCDATA, dtd_bib, dtd_emph, dtd_foreign, dtd_img, dtd_kursiv, dtd_person, dtd_url, dtd_term};
 dtd_title [label="title", tooltip=""]
 dtd_title -> {dtd_PCDATA};
+dtd_kursiv [label="kursiv", tooltip=""]
+dtd_kursiv -> {dtd_PCDATA};
+dtd_author [label="author", tooltip=""]
+dtd_author -> {dtd_PCDATA};
+dtd_term [label="term", tooltip=""]
+dtd_term -> {dtd_PCDATA, dtd_emph, dtd_foreign, dtd_kursiv};
+dtd_check [label="check", tooltip=""]
+dtd_check -> {dtd_question, dtd_answer};
+dtd_person [label="person", tooltip=" name CDATA #REQUIRED"]
+dtd_person -> {dtd_PCDATA, dtd_person};
+dtd_text [label="text", tooltip=""]
+dtd_text -> {dtd_PCDATA, dtd_list, dtd_p, dtd_term};
+dtd_option [label="option", tooltip=""]
+dtd_option -> {dtd_text, dtd_action};
+dtd_module [label="module", tooltip=" id NMTOKEN #REQUIRED"]
+dtd_module -> {dtd_meta, dtd_chapter};
+dtd_answer [label="answer", tooltip=" type ( single | multi )  #IMPLIED"]
+dtd_answer -> {dtd_option};
+dtd_version [label="version", tooltip=""]
+dtd_version -> {dtd_PCDATA};
+dtd_quantity [label="quantity", tooltip=""]
+dtd_quantity -> {dtd_PCDATA};
+dtd_h2 [label="h2", tooltip=""]
+dtd_h2 -> {dtd_PCDATA, dtd_term};
+dtd_detail [label="detail", tooltip=""]
+dtd_detail -> {dtd_PCDATA};
+dtd_bib [label="bib", tooltip=" page CDATA id CDATA #REQUIRED"]
+dtd_bib -> {dtd_PCDATA, dtd_person};
+dtd_question [label="question", tooltip=""]
+dtd_question -> {dtd_text};
+dtd_emph [label="emph", tooltip=""]
+dtd_emph -> {dtd_PCDATA};
+dtd_p [label="p", tooltip=" type ( detail | example | quote ) #IMPLIED"]
+dtd_p -> {dtd_PCDATA, dtd_bib, dtd_detail, dtd_emph, dtd_foreign, dtd_img, dtd_kursiv, dtd_person, dtd_quantity, dtd_url, dtd_term};
+dtd_action [label="action", tooltip=""]
+dtd_action -> {dtd_text, dtd_url};
 dtd_h3 [label="h3", tooltip=""]
 dtd_h3 -> {dtd_PCDATA, dtd_term};
 }
