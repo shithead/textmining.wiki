@@ -91,6 +91,10 @@ data enthält die Kurse.
 
 lib enthält abhängigen Bibliotheken für die Perlscripte.
 
+    lib
+    └── bibliothek.pm
+        └── ...
+
 public enthält die umgewandelten html-Dateien. Zusätzlich sind dort
 alle verfügbaren Stylsheets und Javascript Dateien zu finden.
 
