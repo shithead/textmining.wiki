@@ -8,6 +8,7 @@ Setting up textmining is a # step process:
     1. [Application](#step2a)
     2. [Web Server](#step2b)
 3. [Using](#step3)
+[see also](#see_also)
 
 <a name="step1" />
 ## Step1 Installing
@@ -64,7 +65,7 @@ via Packagesystem:
 
 list is stored in file _requirements.txt_:
 
-    $ cpan \`cat requirements.txt\`
+    $ cpan `cat requirements.txt`
 
 <a name="step2" />
 ## Step2 Configurating
@@ -72,9 +73,80 @@ list is stored in file _requirements.txt_:
 <a name="step2a" />
 ## Step2a Configurating Application
 
+File to edit _textmining.conf_ in the parent directory.
+
+### Minimal Configurating
+
+Filecontent:
+
+    {}
+
+### Recommended Configurating
+
+Filecontent:
+
+    {
+    log => {
+            path  => 'log/development.log',
+            level => 'debug'
+    },
+    path => {
+        data => app->home->rel_dir('data'),
+        public => app->home->rel_dir('public/course')
+    },
+    home  => '/usr/home/PwnyTail/devel/git/textmining',
+    mode  => 'development'
+    }
+
+Extra configurating parameter is:
+
+    ...
+    path => {
+        data => app->home->rel_dir('data'),
+        public => app->home->rel_dir('public/course')
+    },
+    ...
+
+Say textmining where found the course XML data and the target directory
+for the release.
+
+### [Hypnotoad][hypnotoad]
+
+Filecontent:
+
+    {
+      hypnotoad => {
+        listen  => ['https://*:443?cert=/etc/server.crt&key=/etc/server.key'],
+        workers => 10
+      }
+    }
+
 <a name="step2b" />
 ## Step2a Configurating Web Server
 
 <a name="step3" />
 ## Step3 Using
+
+### [Bult-in web server][built-in_web_server]
+
+Start Application:
+
+    $ ./script/my_app daemon
+    Server available at http://127.0.0.1:3000
+
+### [Hypnotoad][hypnotoad]
+
+Start Application:
+
+    $ hypnotoad script/textmining
+    Server available at http://127.0.0.1:8080.
+
+<a name="see_also" />
+## see also
+
+[Mojolicious Cookbook][mojo_cookbook]
+
+[built-in_web_server]: http:/mojolico.us/perldoc/Mojolicious/Guides/Cookbook#Built-in-web-server
+[hypnotoad]: http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Hypnotoad
+[mojo_cookbook]: http:/mojolico.us/perldoc/Mojolicious/Guides/Cookbook
 
