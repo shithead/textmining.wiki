@@ -66,54 +66,92 @@ Enthält:
     .
     ├── data
     ├── lib
-    ├── public
-    │   └── layouts
-    │       ├── css
-    │       ├── img
-    │       └── js
-    └── res
+    ├── script
+    ├── t
+    └── textmining.conf
 
 
-cgi-bin enthält benötigte _CGI_-Scripte in _Perl_ geschrieben.
-
-    cgi-bin
-    └── index.cgi
-        └── ...
-
-data enthält die Kurse.
+_data_ enthält die Kurse.
 
     data
-    ├── kursname
-    │   ├── modul.xml
-    │   └── ...
+    ├── <kursname>
+    │   ├── corpus
+    │   │   └── <corpus>.vrt
+    │   ├── library
+    │   │   └── <biblographie>.xml
+    │   ├── module
+    │   │   └── <module>.xml
+    │   └── res
+    │       ├── image
+    │       │   └── ...
+    │       └── ...
     └── ...
 
-lib enthält abhängigen Bibliotheken für die Perlscripte.
+Kurse enthalten Verzeichnisse für Corpus, Biblographie (library), Modul und weitere Ressourcen (res).
 
-    lib
-    └── bibliothek.pm
-        └── ...
+_res_ enthält zusätzliche Ressourcendateien für die Module, wie zum Beispiel Bilder.
 
-public enthält die umgewandelten html-Dateien. Zusätzlich sind dort
-alle verfügbaren Stylsheets und Javascript Dateien zu finden.
-
-    pubilc
-    ├── kursname
-    │   ├── modulname
-    │   │   ├── kapitel_nr
-    │   │   │   ├── page_nr.html
-    │   │   │   └── ...
-    │   │   └── ...
+    res
+    ├── image
     │   └── ...
     └── ...
 
-Kursverzeichnisstruktur wird durch die Perlscripte erstellt.
+_lib_ enthält abhängigen Bibliotheken für die Perlscripte.
 
-res enthält Ressourcendateien für die Perlscripte.
+    lib
+    ├── <perl-module>.pm
+    └── Textmining
+        ├── Assert
+        │   └── ...
+        ├── Course
+        │   └── ...
+        ├── Plugin
+        │   └── ...
+        ├── public
+        │   └── ...
+        ├── templates
+        │   └── ...
+        └── ...
 
-    res
-    ├── MANIFEST
-    ├── course.dtd
-    ├── course.xsl
+_public_ enthält die umgewandelten html-Dateien. Zusätzlich sind dort
+alle verfügbaren Stylsheets und Javascript Dateien zu finden.
+
+    pubilc
+    ├── course
+    │   ├── <kursname>
+    │   │   ├── <modulname>
+    │   │   │   ├── <nr>_<kapitel>
+    │   │   │   │   ├── <nr>_<page>.html
+    │   │   │   │   └── ...
+    │   │   │   └── ...
+    │   │   └── ...
+    │   └── ...
     └── ...
 
+Kursverzeichnisstruktur wird durch den Controller erstellt.
+
+_templates_ enthält Schemadateien für Mojolicious und die Regeldatein für das XSLT.
+
+    templates
+    ├── <controllername>
+    │   ├── <view>.html.ep
+    │   └── ...
+    ├── layouts
+    │   ├── default.html.ep
+    │   └── ...
+    └── res
+        └── xsl
+            └── ...
+
+_script_ enthält das Startscript.
+
+    script
+    └── textmining
+
+_t_ enthält die Testscripte
+
+    t
+    ├── <nr>_<name>.t
+    └── ...
+
+_textmining.conf_ enthält die Konfiguration.
