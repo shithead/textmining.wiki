@@ -48,9 +48,12 @@ zum Framwork _Bootstrap_ gehörigenden Dateien.
 ##### pl
 
 Perlscripte. Die Scriptsprache Perl wird im Controllerlayer
-verwendet. Mit Hilfe des Controller-Framework [_mojolicious_][mojo] werden die 
-html-Dateien ausgeliefert und interaktionen mit dem NuterzerInnen zur Verfügung
-stellen.
+verwendet. 
+Die Auslieferung der html-Dateien und die interaktion mit dem/der NuterzIn
+erfolgt über:
+
+*   Framework [_mojolicious_][mojo] 
+*   _CGI_-Scripte
 
 [mojo]: http://mojolicio.us/
 
@@ -108,11 +111,12 @@ alle verfügbaren Stylsheets und Javascript Dateien zu finden.
     │   └── ...
     └── ...
 
-Kursverzeichnisstruktur wird durch die Pelrscripte erstellt.
+Kursverzeichnisstruktur wird durch die Perlscripte erstellt.
 
 res enthält Ressourcendateien für die Perlscripte.
 
     res
+    ├── MANIFEST
     ├── course.dtd
     ├── course.xsl
     └── ...
