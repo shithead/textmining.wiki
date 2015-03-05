@@ -14,6 +14,6 @@
 
 [**Usecases User Textmining**](NutzerIn)
 
-[**See Also**]
+**See Also**
 
 - [Glossar](Glossar)

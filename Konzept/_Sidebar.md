@@ -8,6 +8,6 @@
 - [Concept tech. Ideas](tecchnische_Ideen)
 - [Concpet Glossar](Glossar)
 
-[**See Also**]
+**See Also**
 
 - [Glossar](Glossar)
