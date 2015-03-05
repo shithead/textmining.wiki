@@ -24,8 +24,7 @@ Die Eingangsdatum _XML_ wird über _XSLT_ in _HMTL_ umgewandelt.
 Die xml-Dateiestruktur wird durch eine System dtd-Datei schematisiert.
 Dies geschieht durch das Einbinden der dtd-Datei in die xml-Datei.
 
-![Die graphische Darstellung der dtd-Datei.](../dtd_graph.svg "DTD in Graphviz")
-![](./dtd_graph.svg "DTD in Graphviz")
+[[Die graphische Darstellung der dtd-Datei.|/images/dtd_graphviz.png "DTD in Graphviz")
 
 
 ##### xslt, html
@@ -53,13 +52,12 @@ Die Auslieferung der html-Dateien und die interaktion mit dem/der NuterzIn
 erfolgt über:
 
 *   Framework [_mojolicious_][mojo] 
-*   _CGI_-Scripte
 
 [mojo]: http://mojolicio.us/
 
 Enthält:
 
-* Processor für die Umwandlung der xml-Dateien mit dem xslt-Schema in _HTML_.
+* Processor für die Umwandlung der xml-Dateien mit dem xslt-Schema nach _HTML_.
 * erstellt und löscht Verzeichnisse und Dateien
 * ausliefern der html-Dateien
 * bereitstellen Zugriffsschutz
@@ -67,7 +65,6 @@ Enthält:
 ##### Verzeichnisstruktur
 
     .
-    ├── cgi-bin
     ├── data
     ├── lib
     ├── public
