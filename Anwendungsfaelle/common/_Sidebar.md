@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**Textmining Usecases**](Usecases)
+[**HOME**](Home) > [**Textmining Usecases**](Usecases_Index)
 
 [**Usecases Administration Textmining**](AdministratorIn)
 
@@ -11,3 +11,9 @@
 - [Kurs deaktivieren](AdministratorIn_deaktivieren)
 - [SCORM export](AdministratorIn_SCORM_Export)
 - [SCORM import](AdministratorIn_SCORM_Import)
+
+[**Usecases User Textmining**](NutzerIn)
+
+[**See Also**]
+
+- [Glossar](Glossar)
