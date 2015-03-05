@@ -107,8 +107,8 @@ Extra configurating parameter is:
     },
     ...
 
-Say textmining where found the course XML data and the target directory
-for the release.
+Say textmining where found the course XML _data_ and the target _public_
+directory for the release.
 
 ### [Hypnotoad][hypnotoad]
 
@@ -123,6 +123,69 @@ Filecontent:
 
 <a name="step2b" />
 ## Step2a Configurating Web Server
+
+### [Nginx][nginx]
+One of the most popular setups these days is Hypnotoad behind an Nginx reverse proxy, which even supports WebSockets in newer versions.
+
+    upstream myapp {
+      server 127.0.0.1:8080;
+    }
+    server {
+      listen 80;
+      server_name localhost;
+      location / {
+        proxy_pass http://myapp;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+      }
+    }
+
+### [Apache/mod_proxy][mod_proxy]
+
+It is recomended to use Apache2.4.
+
+Another good reverse proxy is Apache with mod_proxy, the configuration looks quite similar to the Nginx one above.
+
+    <VirtualHost *:80>
+      ServerName localhost
+      <Proxy *>
+        Order deny,allow
+        Allow from all
+      </Proxy>
+      ProxyRequests Off
+      ProxyPreserveHost On
+      ProxyPass / http://localhost:8080/ keepalive=On
+      ProxyPassReverse / http://localhost:8080/
+      RequestHeader set X-Forwarded-Proto "http"
+    </VirtualHost>
+
+### [Apache/CGI][cgi]
+
+It is recomended to use Apache2.4.
+
+CGI is supported out of the box and your Mojolicious application will automatically detect that it is executed as a CGI script. It's use in production environments is discouraged though, because as a result of how CGI works, it is very slow and many web servers are making it exceptionally hard to configure properly.
+
+    ScriptAlias / /home/sri/my_app/script/my_app/
+
+### [Apache/mod_proxy_wstunnel][mod_proxy_wstunnel]
+
+It is recomended to use Apache2.4.
+
+This module requires the service of mod_proxy. It provides support for the tunnelling of web socket connections to a backend websockets server. The connection is automagically upgraded to a websocket connection:
+
+    Upgrade: WebSocket
+    Connection: Upgrade
+    Proxying requests to websockets server
+
+    ProxyPass /module/ws  ws://domain.tld/module/ws
+
+or
+
+    ProxyPass /module/ws  wss://domain.tld/module/ws
 
 <a name="step3" />
 ## Step3 Using
@@ -146,6 +209,10 @@ Start Application:
 
 [Mojolicious Cookbook][mojo_cookbook]
 
+[nginx]: http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Nginx
+[mod_proxy]: http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Apache-mod_proxy
+[cgi]: http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Apache-CGI
+[mod_proxy_wstunnel]: https://httpd.apache.org/docs/2.4/mod/mod_proxy_wstunnel.html
 [built-in_web_server]: http:/mojolico.us/perldoc/Mojolicious/Guides/Cookbook#Built-in-web-server
 [hypnotoad]: http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Hypnotoad
 [mojo_cookbook]: http:/mojolico.us/perldoc/Mojolicious/Guides/Cookbook
