@@ -1,0 +1,13 @@
+[**HOME**](Home) > [**Textmining Usecases**](Usecases)
+
+[**Usecases Administration Textmining**](AdministratorIn)
+
+- [Install](AdministratorIn_Install)
+- [Kurs Packet Hochladen](AdministratorIn_Kurs-Packet_Hochladen)
+- [Kurs Packet Löschen](AdministratorIn_Kurs-Packet_Loeschen)
+- [Kurs entfernen](AdministratorIn_Kurs_Entfernen)
+- [Kurs hinzufügen/aktualisieren](AdministratorIn_Kurs_Hinzu-Aktua)
+- [Kurs aktivieren](AdministratorIn_aktivieren)
+- [Kurs deaktivieren](AdministratorIn_deaktivieren)
+- [SCORM export](AdministratorIn_SCORM_Export)
+- [SCORM import](AdministratorIn_SCORM_Import)
