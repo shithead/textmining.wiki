@@ -24,7 +24,7 @@ Die Eingangsdatum _XML_ wird über _XSLT_ in _HMTL_ umgewandelt.
 Die xml-Dateiestruktur wird durch eine System dtd-Datei schematisiert.
 Dies geschieht durch das Einbinden der dtd-Datei in die xml-Datei.
 
-[[Die graphische Darstellung der dtd-Datei.|/images/dtd_graphviz.png "DTD in Graphviz")
+[[Die graphische Darstellung der dtd-Datei.|/images/dtd_graphviz.png "DTD in Graphviz"]]
 
 
 ##### xslt, html
