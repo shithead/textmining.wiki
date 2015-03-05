@@ -4,7 +4,7 @@ analysing powered by [wiMieScience][wiMieScience], [PwnyTail][pwnytail] and
 
 | Concepts | Usecases | Setup Guide |
 |----------|----------|-------------|
-|[[Concepts|Concepts_Index]]| [[Usecases|Usescases_Index]] | [[Setup Guide|Setting-up-textmining]] |
+|[[Concepts|Concepts_Index]]| [[Usecases|Usecases_Index]] | [[Setup Guide|Setting-up-textmining]] |
 | A list of beginning conceptions| A list and explaining of usecases | A step-by-step guide to running textmining. |
 
 [wiMieScience]: https://github.com/wiMieScience

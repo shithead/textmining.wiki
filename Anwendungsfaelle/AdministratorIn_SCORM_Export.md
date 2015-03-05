@@ -1,6 +1,6 @@
 # Kurzbeschreibung
 
- Export von SCORM-Packet.
+ Export von Kurs als SCORM-Packet.
 
 # Akteur
 
@@ -8,24 +8,33 @@
 
 # Vorbedingung
 
-* Kurs-Packet muss vorhanden sein
+* SW-System muss installiert sein
+* SW-System sollte via Webbrowser erreichbar sein
+* ein Kurs muss vorhanden sein
+
+ TODO: Kurs-Struktur nachtragen
 
 # Nachbedingung
 
-* keine
+* Kurs ist als SCORM-Packet exportiert
 
 # Trigger
 
 keiner
 
 # Szenarios
-1. __Hauptszenario:__ Kurs-Packet wird als SCORM-Packet via Administrationsoberfläche exportiert.
-    1. Kurs-Packet auswählen
-    2. export SCORM
+1. __Hauptszenario (Standardablauf):__ Kurs als SCORM wird via Webseite hinzugefügt
+    1. Kurs auswählen
+    2. Kurs in ein SCORM-Packet exportieren
+    3. SCORM-Packet in Kursverzeichnis ablegen
+2. __Nebenszenario:__ Kurs wird direkt auf dem Zielrechner abgelegt
+    1. Ablegen in Kursverzeichnis
 
 # Satzschablone
 
-Beim Exportieren der Kurse über die Adminstrationsoberfäche des SW-Systems 
-als SCORM-Packet muss das Kurs-Packet im *upload* Verzeichnis vorhanden sein.
-Das *Kurs-Packet verwalten* System muss das Kurs-Packet in ein SCORM-Packet umwandeln.
-Packet wird dann über die Funktion *runterladen* versendet.
+Beim Exportiern eines Kurses als SCORM-Packet über die AdministratorIn Oberfläche
+des SW-Systems muss das "SCORM export"-System den Kurs in ein SCORM-Packet packen
+und im Kursverzeichnis ablegen.
+
+Beim Hinzufügen eines Kurses durch den/die AdministratorIn muss das SCORM-Packet
+im Kursverzeichnis abgelegt werden.

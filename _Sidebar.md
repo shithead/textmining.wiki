@@ -7,7 +7,7 @@
 - [Concept Views](Ansichten)
 - [Concept Entities](Entities)
 - [Concept Schema](Schema)
-- [Concept tech. Ideas](tecchnische_Ideen)
+- [Concept tech. Ideas](technische_Ideen)
 - [Concpet Glossar](Glossar)
 
 [**Textmining Usecases**](Usecases_Index)
@@ -15,12 +15,12 @@
 - [Usecases Administration Textmining](AdministratorIn)
 - [Usecases User Textmining](NutzerIn)
 
-[**Setup Guide**]
+**Setup Guide**
 
 - [Setup Guide](Setting-up-textmining)
 
 [**Usecases User Textmining**](NutzerIn)
 
-[**See Also**]
+**See Also**
 
 - [Glossar](Glossar)

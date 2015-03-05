@@ -7,8 +7,8 @@
 - [Kurs Packet Löschen](AdministratorIn_Kurs-Packet_Loeschen)
 - [Kurs entfernen](AdministratorIn_Kurs_Entfernen)
 - [Kurs hinzufügen/aktualisieren](AdministratorIn_Kurs_Hinzu-Aktua)
-- [Kurs aktivieren](AdministratorIn_aktivieren)
-- [Kurs deaktivieren](AdministratorIn_deaktivieren)
+- [Kurs aktivieren](AdministratorIn_Kurs_aktivieren)
+- [Kurs deaktivieren](AdministratorIn_Kurs_deaktivieren)
 - [SCORM export](AdministratorIn_SCORM_Export)
 - [SCORM import](AdministratorIn_SCORM_Import)
 
