@@ -19,8 +19,6 @@
 
 - [Setup Guide](Setting-up-textmining)
 
-[**Usecases User Textmining**](NutzerIn)
-
 **See Also**
 
 - [Glossar](Glossar)
