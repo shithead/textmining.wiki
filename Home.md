@@ -5,7 +5,6 @@ analysing powered by [wiMieScience][wiMieScience], [PwnyTail][pwnytail] and
 | Setup Guide |
 |-------------|
 | [[Setup Guide|Setting-up-textmining]] |
-|------------------------|
 | A step-by-step guide to running textmining. |
 
 [wiMieScience]: https://github.com/wiMieScience
