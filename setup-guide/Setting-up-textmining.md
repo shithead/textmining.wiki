@@ -105,6 +105,7 @@ Extra configurating parameter is:
         data => app->home->rel_dir('data'),
         public => app->home->rel_dir('public/course')
     },
+    home_uri => '/',
     ...
 
 Say textmining where found the course XML _data_ and the target _public_
